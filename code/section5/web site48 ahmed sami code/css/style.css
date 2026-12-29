@@ -1,0 +1,99 @@
+/* التنسيقات العامة - كود الأستاذ الرسمي من web code/section5 */
+/* ملاحظة: الصورة من الإنترنت (pexels) وليست محلية — يحتاج إنترنت */
+
+/* قسم المتغيرات العامة */
+:root {
+  --primary-color: rgba(
+    13,
+    110,
+    139,
+    0.75
+  ); /* اللون الأساسي الأزرق المخضر بشفافية 75% */
+  --overlay-color: rgba(
+    24,
+    39,
+    51,
+    0.85
+  ); /* لون طبقة القائمة التراكبية بشفافية 85% */
+  --menu-speed: 0.75s; /* سرعة حركة فتح وإغلاق القائمة */
+}
+
+/* إعادة ضبط عامة لجميع العناصر */
+* {
+  margin: 0; /* إزالة الهوامش الافتراضية */
+  padding: 0; /* إزالة الحشوات الافتراضية */
+  box-sizing: border-box; /* احتساب الحشوة والحدود ضمن العرض */
+}
+
+/* تنسيق جسم الصفحة */
+body {
+  font-family: "Roboto", sans-serif; /* خط روبوتو */
+  line-height: 1.4; /* ارتفاع السطر — الأستاذ يستخدم 1.4 وليس 1.6 */
+}
+
+/* حاوية توسيط المحتوى */
+.container {
+  max-width: 960px; /* أقصى عرض للحاوية */
+  margin: auto; /* توسيط أفقي */
+  overflow: hidden; /* إخفاء المحتوى الزائد */
+  padding: 0 3rem; /* حشوة جانبية */
+}
+
+/* قسم العرض الرئيسي */
+.showcase {
+  background: var(
+    --primary-color
+  ); /* لون خلفية شفاف على الأب — قد يخفي الصورة على Edge */
+  color: #fff; /* نصوص بيضاء */
+  height: 100vh; /* ارتفاع الشاشة كاملاً */
+  position: relative; /* مرجع للعناصر المطلقة */
+}
+
+/* العنصر الزائف: صورة الخلفية */
+.showcase:before {
+  content: ""; /* تفعيل العنصر الزائف */
+  background: url("https://images.pexels.com/photos/533923/pexels-photo-533923.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=750&w=1260")
+    no-repeat center center/cover; /* صورة من الإنترنت وليس من مجلد img */
+  position: absolute; /* موضع مطلق */
+  top: 0; /* محاذاة علوية */
+  left: 0; /* محاذاة يسارية */
+  width: 100%; /* عرض كامل */
+  height: 100%; /* ارتفاع كامل */
+  z-index: -1; /* خلف المحتوى */
+}
+
+/* توسيط المحتوى بالفليكس بوكس */
+.showcase .showcase-inner {
+  display: flex; /* تفعيل الفليكس بوكس */
+  flex-direction: column; /* ترتيب عمودي */
+  align-items: center; /* توسيط أفقي */
+  justify-content: center; /* توسيط عمودي */
+  text-align: center; /* نصوص في المركز */
+  height: 100%; /* ارتفاع كامل */
+}
+
+/* تنسيق العنوان الرئيسي — موجود في كود الأستاذ وناقص في كودي القديم */
+.showcase h1 {
+  font-size: 4rem; /* حجم خط العنوان Welcome */
+}
+
+/* تنسيق الفقرة — موجود في كود الأستاذ وناقص في كودي القديم */
+.showcase p {
+  font-size: 1.3rem; /* حجم خط الفقرة */
+}
+
+/* تنسيق زر Read More — موجود في كود الأستاذ وناقص في كودي القديم */
+.btn {
+  display: inline-block; /* يجعل الرابط يقبل الأبعاد */
+  border: none; /* بدون حدود */
+  background: var(--primary-color); /* لون خلفية الزر */
+  color: #fff; /* نص أبيض */
+  padding: 0.75rem 1.5rem; /* حشوة داخلية للزر */
+  margin-top: 1rem; /* مسافة فوق الزر */
+  transition: opacity 1s ease-in-out; /* تأثير انتقالي على الشفافية */
+  text-decoration: none; /* إزالة الخط التحتي */
+}
+
+.btn:hover {
+  opacity: 0.7; /* تخفيف الشفافية عند مرور الفأرة */
+}

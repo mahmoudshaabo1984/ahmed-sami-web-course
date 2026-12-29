@@ -1,0 +1,127 @@
+html 
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- قسم تضمين خط جوجل -->
+    <link
+      href="https://fonts.googleapis.com/css?family=Roboto"
+      rel="stylesheet"
+    />
+
+    <!-- قسم ربط ملفات CSS -->
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/menu.css" />
+
+    <title>CSS Hamburger Menu</title>
+  </head>
+  <body>
+    <!-- القسم الأول: الغلاف الخارجي للقائمة التراكبية -->
+    <div class="menu-wrap">
+      <!-- زر التبديل المخفي الذي يتحكم في فتح وإغلاق القائمة -->
+      <input type="checkbox" class="toggler" />
+      <!-- الأيقونة المرئية لقائمة الهامبرغر -->
+      <div class="hamburger"><div></div></div>
+      <!-- محتوى القائمة والروابط -->
+      <div class="menu">
+        <div>
+          <div>
+            <ul>
+              <li><a href="#">Home</a></li>
+              <li><a href="#">About</a></li>
+              <li><a href="#">Services</a></li>
+              <li><a href="#">Contact</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- القسم الثاني: واجهة المحتوى الرئيسية -->
+    <header class="showcase">
+      <!-- حاوية لضبط المحتوى في منتصف الشاشة -->
+      <div class="container showcase-inner">
+        <h1>Welcome</h1>
+        <p>
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas
+          maiores sint impedit delectus quam molestiae explicabo cum facere
+          ratione veritatis.
+        </p>
+        <a href="#" class="btn">Read More</a>
+      </div>
+    </header>
+  </body>
+</html>
+
+
+
+
+
+css 
+	/* التنسيقات العامة لمشروع قائمة الهامبرغر - المحاضرة 48 */
+/* كودي المُعدَّل - يعمل على Windows + Edge مع صورة محلية */
+
+/* قسم المتغيرات العامة */
+:root {
+  --primary-color: rgba(13, 110, 139, 0.75); /* اللون الأساسي الأزرق المخضر بشفافية 75% */
+  --overlay-color: rgba(24, 39, 51, 0.85); /* لون الطبقة التراكبية الداكنة بشفافية 85% */
+  --menu-speed: 0.75s; /* سرعة حركة فتح وإغلاق القائمة */
+}
+
+/* قسم إعادة الضبط العام للعناصر */
+* {
+  box-sizing: border-box; /* احتساب الحشوة والحدود ضمن العرض والارتفاع */
+  margin: 0; /* إزالة الهوامش الافتراضية */
+  padding: 0; /* إزالة الحشوات الافتراضية */
+}
+
+/* تنسيق جسم الصفحة */
+body {
+  font-family: 'Roboto', sans-serif; /* خط روبوتو كخط أساسي */
+  line-height: 1.6; /* ارتفاع السطر لسهولة القراءة */
+}
+
+/* حاوية تنسيق وتوسيط المحتوى */
+.container {
+  max-width: 960px; /* أقصى عرض للحاوية على الشاشات الكبيرة */
+  margin: auto; /* توسيط أفقي */
+  overflow: hidden; /* إخفاء المحتوى الزائد */
+  padding: 0 3rem; /* حشوة جانبية ثلاثة ريم */
+}
+
+/* قسم العرض الرئيسي للموقع */
+.showcase {
+  /* [محذوف] background-color: var(--primary-color); — حُذف لأنه على Edge يُرسَم فوق الصورة ويخفيها */
+  color: #fff; /* تلوين النصوص باللون الأبيض */
+  height: 100vh; /* ارتفاع الشاشة كاملاً */
+  position: relative; /* مرجع للعناصر المطلقة بداخله */
+}
+
+/* العنصر الزائف: الصورة + طبقة اللون معاً */
+.showcase:before {
+  content: ''; /* تفعيل العنصر الزائف */
+  /* [مُعدَّل] بدل background-image منفردة، دمجنا اللون والصورة في background واحدة */
+  background:
+    linear-gradient(var(--primary-color), var(--primary-color)), /* الطبقة العلوية: اللون الشفاف */
+    url('../img/showcase.jpg') no-repeat center center / cover; /* الطبقة السفلية: الصورة المحلية */
+  /* [محذوف] background-image: url('../img/showcase.jpg'); — استُبدل بالدمج أعلاه */
+  /* [محذوف] background-repeat: no-repeat; — أصبح مختصراً داخل background */
+  /* [محذوف] background-position: center center; — أصبح مختصراً داخل background */
+  /* [محذوف] background-size: cover; — أصبح مختصراً داخل background */
+  position: absolute; /* موضع مطلق داخل .showcase */
+  top: 0; /* محاذاة مع الحافة العلوية */
+  left: 0; /* محاذاة مع الحافة اليسرى */
+  width: 100%; /* عرض كامل */
+  height: 100%; /* ارتفاع كامل */
+  z-index: -1; /* يبقى خلف النصوص — الآن آمن لأن اللون داخل :before وليس على الأب */
+}
+
+/* الحاوية الداخلية لتوسيط المحتوى بالفليكس بوكس */
+.showcase .showcase-inner {
+  display: flex; /* تفعيل الفليكس بوكس */
+  flex-direction: column; /* ترتيب عمودي */
+  align-items: center; /* توسيط أفقي */
+  justify-content: center; /* توسيط عمودي */
+  text-align: center; /* محاذاة النصوص للمركز */
+  height: 100%; /* ارتفاع كامل لتفعيل التوسيط الرأسي */
+}

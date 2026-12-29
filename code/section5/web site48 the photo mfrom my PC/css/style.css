@@ -1,0 +1,64 @@
+/* التنسيقات العامة لمشروع قائمة الهامبرغر */
+
+/* قسم المتغيرات العامة */
+:root {
+  --primary-color: rgba(13, 110, 139, 0.75); /* اللون الأزرق المخضر بشفافية 75% */
+  --overlay-color: rgba(24, 39, 51, 0.85); /* لون الطبقة التراكبية الداكنة بشفافية 85% */
+  --menu-speed: 0.75s; /* سرعة حركة فتح وإغلاق القائمة */
+}
+
+/* قسم إعادة الضبط العام */
+* {
+  box-sizing: border-box; /* الحشوة والحدود محسوبة ضمن العرض */
+  margin: 0; /* إزالة الهوامش الافتراضية */
+  padding: 0; /* إزالة الحشوات الافتراضية */
+}
+
+/* تنسيق جسم الصفحة */
+body {
+  font-family: 'Roboto', sans-serif; /* خط روبوتو كخط أساسي */
+  line-height: 1.6; /* ارتفاع السطر لمنع تلاصق الأسطر */
+}
+
+/* حاوية توسيط المحتوى */
+.container {
+  max-width: 960px; /* أقصى عرض للحاوية */
+  margin: auto; /* توسيط أفقي تلقائي */
+  overflow: hidden; /* إخفاء المحتوى الزائد */
+  padding: 0 3rem; /* حشوة جانبية ثلاثة ريم */
+}
+
+/* قسم العرض الرئيسي */
+.showcase {
+  color: #fff; /* النصوص بيضاء */
+  height: 100vh; /* ارتفاع الشاشة كاملاً */
+  position: relative; /* مرجع للعناصر المطلقة بداخله */
+}
+
+/* العنصر الزائف: صورة الخلفية مع الطبقة الشفافة */
+.showcase:before {
+  content: ''; /* تفعيل العنصر الزائف */
+
+  /* الطبقة الأولى (فوق): اللون الشفاف الأزرق */
+  /* الطبقة الثانية (تحت): صورتك المحلية من مجلد img */
+  background:
+    linear-gradient(var(--primary-color), var(--primary-color)),
+    url('../img/showcase.jpg') no-repeat center center / cover;
+
+  position: absolute; /* موضع مطلق داخل .showcase */
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1; /* يبقى خلف النصوص */
+}
+
+/* توسيط المحتوى بالفليكس بوكس */
+.showcase .showcase-inner {
+  display: flex; /* تفعيل الفليكس بوكس */
+  flex-direction: column; /* ترتيب عمودي */
+  align-items: center; /* توسيط أفقي */
+  justify-content: center; /* توسيط عمودي */
+  text-align: center; /* النصوص في المركز */
+  height: 100%; /* ارتفاع كامل لتفعيل التوسيط الرأسي */
+}
