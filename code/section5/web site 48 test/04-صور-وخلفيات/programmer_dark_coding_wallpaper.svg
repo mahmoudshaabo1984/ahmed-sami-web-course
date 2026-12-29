@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" role="img" aria-labelledby="title desc">
+  <title id="title">Dark Coding Wallpaper</title>
+  <desc id="desc">A dark desktop wallpaper inspired by coding, accessibility, and a code editor workspace.</desc>
+
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#07111f" />
+      <stop offset="0.48" stop-color="#0b1728" />
+      <stop offset="1" stop-color="#031018" />
+    </linearGradient>
+
+    <radialGradient id="glowBlue" cx="70%" cy="35%" r="55%">
+      <stop offset="0" stop-color="#1f9cf0" stop-opacity="0.34" />
+      <stop offset="0.5" stop-color="#1f9cf0" stop-opacity="0.08" />
+      <stop offset="1" stop-color="#1f9cf0" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="glowGreen" cx="20%" cy="80%" r="45%">
+      <stop offset="0" stop-color="#20e3b2" stop-opacity="0.22" />
+      <stop offset="1" stop-color="#20e3b2" stop-opacity="0" />
+    </radialGradient>
+
+    <filter id="softShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="22" stdDeviation="28" flood-color="#000" flood-opacity="0.45" />
+    </filter>
+
+    <filter id="smallGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#ffffff" stroke-opacity="0.035" stroke-width="1" />
+    </pattern>
+  </defs>
+
+  <rect width="1920" height="1080" fill="url(#bg)" />
+  <rect width="1920" height="1080" fill="url(#glowBlue)" />
+  <rect width="1920" height="1080" fill="url(#glowGreen)" />
+  <rect width="1920" height="1080" fill="url(#grid)" />
+
+  <g opacity="0.42" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#6ee7d8">
+    <text x="96" y="128">const learner = "Mahmoud";</text>
+    <text x="96" y="174">function buildFuture(code) {</text>
+    <text x="136" y="220">return logic + patience + practice;</text>
+    <text x="96" y="266">}</text>
+    <text x="1420" y="790">&lt;section class="showcase"&gt;</text>
+    <text x="1420" y="836">background: dark;</text>
+    <text x="1420" y="882">accessibility: true;</text>
+  </g>
+
+  <g transform="translate(210 190)" filter="url(#softShadow)">
+    <rect x="0" y="0" width="1100" height="700" rx="30" fill="#0b1220" stroke="#243247" stroke-width="2" />
+    <rect x="0" y="0" width="1100" height="70" rx="30" fill="#111a2c" />
+    <rect x="0" y="42" width="1100" height="38" fill="#111a2c" />
+
+    <circle cx="42" cy="35" r="10" fill="#ff5f57" />
+    <circle cx="76" cy="35" r="10" fill="#ffbd2e" />
+    <circle cx="110" cy="35" r="10" fill="#28c840" />
+
+    <rect x="150" y="18" width="300" height="34" rx="10" fill="#0d243a" stroke="#1b8bd1" stroke-opacity="0.45" />
+    <text x="172" y="41" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#b9d7f0">portfolio.html</text>
+
+    <rect x="0" y="70" width="82" height="630" fill="#090f1a" />
+    <rect x="82" y="70" width="92" height="630" fill="#0d1625" />
+    <rect x="174" y="70" width="926" height="630" fill="#0b1220" />
+
+    <g transform="translate(28 110)" fill="#66839c" opacity="0.9">
+      <rect x="0" y="0" width="28" height="28" rx="5" />
+      <rect x="0" y="58" width="28" height="28" rx="5" />
+      <rect x="0" y="116" width="28" height="28" rx="5" />
+      <rect x="0" y="174" width="28" height="28" rx="5" />
+    </g>
+
+    <g font-family="Consolas, 'Courier New', monospace" font-size="21">
+      <g fill="#51677d" text-anchor="end">
+        <text x="145" y="124">1</text>
+        <text x="145" y="164">2</text>
+        <text x="145" y="204">3</text>
+        <text x="145" y="244">4</text>
+        <text x="145" y="284">5</text>
+        <text x="145" y="324">6</text>
+        <text x="145" y="364">7</text>
+        <text x="145" y="404">8</text>
+        <text x="145" y="444">9</text>
+        <text x="145" y="484">10</text>
+        <text x="145" y="524">11</text>
+      </g>
+
+      <text x="205" y="124" fill="#7dd3fc">:root</text>
+      <text x="270" y="124" fill="#d6deeb"> {</text>
+      <text x="235" y="164" fill="#9cdcfe">--focus</text>
+      <text x="355" y="164" fill="#d6deeb">: </text>
+      <text x="375" y="164" fill="#20e3b2">discipline</text>
+      <text x="490" y="164" fill="#d6deeb">;</text>
+      <text x="235" y="204" fill="#9cdcfe">--theme</text>
+      <text x="350" y="204" fill="#d6deeb">: </text>
+      <text x="372" y="204" fill="#ce9178">dark-mode</text>
+      <text x="485" y="204" fill="#d6deeb">;</text>
+      <text x="205" y="244" fill="#d6deeb">}</text>
+
+      <text x="205" y="324" fill="#c586c0">function</text>
+      <text x="305" y="324" fill="#dcdcaa"> codeWithPurpose</text>
+      <text x="500" y="324" fill="#d6deeb">() {</text>
+      <text x="235" y="364" fill="#c586c0">return</text>
+      <text x="315" y="364" fill="#ce9178"> "Coding turns ideas into tools."</text>
+      <text x="720" y="364" fill="#d6deeb">;</text>
+      <text x="205" y="404" fill="#d6deeb">}</text>
+
+      <text x="205" y="484" fill="#6a9955">// Build quietly. Improve daily. Ship bravely.</text>
+      <text x="205" y="524" fill="#569cd6">const</text>
+      <text x="270" y="524" fill="#9cdcfe"> future</text>
+      <text x="355" y="524" fill="#d6deeb"> = </text>
+      <text x="390" y="524" fill="#dcdcaa">practice</text>
+      <text x="480" y="524" fill="#d6deeb">.</text>
+      <text x="493" y="524" fill="#dcdcaa">repeat</text>
+      <text x="565" y="524" fill="#d6deeb">();</text>
+    </g>
+  </g>
+
+  <g transform="translate(1260 210)" filter="url(#softShadow)">
+    <circle cx="210" cy="210" r="205" fill="#071523" stroke="#1f9cf0" stroke-opacity="0.55" stroke-width="2" />
+    <circle cx="210" cy="210" r="152" fill="#0b1b2d" stroke="#20e3b2" stroke-opacity="0.22" stroke-width="1" />
+    <path d="M123 208 L188 145 L188 186 L300 96 L337 116 L337 305 L300 326 L188 236 L188 276 Z" fill="#1f9cf0" opacity="0.94" />
+    <path d="M188 186 L300 96 L300 326 L188 236 L242 210 Z" fill="#0f75bc" opacity="0.92" />
+    <path d="M123 208 L188 145 L188 276 Z" fill="#32b4ff" opacity="0.86" />
+    <text x="210" y="480" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="28" fill="#dbeafe">VS Code Inspired</text>
+  </g>
+
+  <g transform="translate(210 915)">
+    <text x="0" y="0" font-family="Segoe UI, Arial, sans-serif" font-size="50" font-weight="700" fill="#f8fafc">The Coding Journey</text>
+    <text x="0" y="58" font-family="Segoe UI, Arial, sans-serif" font-size="28" fill="#b9d7f0">Write with patience. Debug with logic. Build with purpose.</text>
+  </g>
+
+  <g opacity="0.7" filter="url(#smallGlow)">
+    <circle cx="1685" cy="145" r="3" fill="#20e3b2" />
+    <circle cx="1728" cy="190" r="2" fill="#7dd3fc" />
+    <circle cx="1510" cy="110" r="2.5" fill="#20e3b2" />
+    <circle cx="1600" cy="935" r="3" fill="#7dd3fc" />
+    <circle cx="1760" cy="880" r="2" fill="#20e3b2" />
+  </g>
+</svg>

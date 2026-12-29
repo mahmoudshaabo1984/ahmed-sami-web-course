@@ -58,7 +58,7 @@ ahmed-sami-web-course/
 
 ## Section 5 practice and notes
 
-Start with the [lecture 45 demo](code/section5/web%20site45/) to try the menu. Lectures 46–48 rebuild the page step by step, so their `menu.css` files are still empty. To run any version locally, open its `index.html` in a browser.
+Start with the [lecture 45 demo](code/section5/web%20site45/) to try the menu. The early practice files for lectures 46–48 have empty `menu.css` files. The [final lecture 48 project](code/section5/web%20site%2048%20test/01-مشاريع-المحاضرة-48/web%20site48-نهائي/) includes the menu styles. To run any version locally, open its `index.html` in a browser.
 
 - **Lecture 45** covers the CSS hamburger menu overlay. [Read the lecture 45 notes](lectures/section5/45%20web%20code%20css%20hamburger%20menu%20overlay%20notes.txt).
 - **Lecture 46** sets up the project and builds the HTML structure. [View the lecture 46 files](code/section5/web%20site46/) or [read the lecture 46 notes](lectures/section5/46%20web%20code%20html%20hamburger%20menu%20notes.txt).
@@ -77,6 +77,24 @@ To compare two ways to apply a colour overlay to the same local image, open `css
 6. [Photo from net example](code/section5/web%20site48%20photo%20from%20net/) references a local `img/showcase.jpg` that is missing from this folder. Use the local photo example above to see the image.
 
 ---
+
+## Lecture 48 project and troubleshooting
+
+The [lecture 48 test folder](code/section5/web%20site%2048%20test/) brings together the project versions, notes on the background image and supporting files.
+
+### Try the final version
+
+1. Open the [final project's index.html](code/section5/web%20site%2048%20test/01-مشاريع-المحاضرة-48/web%20site48-نهائي/index.html) in a browser from your local copy. No build step is needed.
+2. Press Tab to focus the first checkbox. It has no text label, so a screen reader may announce only its role and state. Press Space to open the menu and Space again to close it.
+3. Read [menu.css](code/section5/web%20site%2048%20test/01-مشاريع-المحاضرة-48/web%20site48-نهائي/css/menu.css) to see how the checkbox controls the menu. Read [style.css](code/section5/web%20site%2048%20test/01-مشاريع-المحاضرة-48/web%20site48-نهائي/css/style.css) to see how the gradient and local photo form the background.
+
+### Compare the project files
+
+- [Project versions and teacher's reference code](code/section5/web%20site%2048%20test/01-مشاريع-المحاضرة-48/) include both local and online image examples.
+- [Background image report in Arabic](code/section5/web%20site%2048%20test/01-مشاريع-المحاضرة-48/web%20site48/تقرير-حل-مشكلة-الصورة.md) explains the changes shown in the [browser screenshot](code/section5/web%20site%2048%20test/01-مشاريع-المحاضرة-48/web%20site48/_verify_screenshot.png).
+- [Three code samples with Arabic comments](code/section5/web%20site%2048%20test/03-تقارير-وملاحظات/محاضرة-48-مقارنة-الأكواد/) compare my earlier CSS, my revised CSS and the teacher's CSS.
+- [Reports and notes](code/section5/web%20site%2048%20test/03-تقارير-وملاحظات/) include a Markdown explanation, a Word report and a Node.js script for generating the report.
+- [Wallpaper files](code/section5/web%20site%2048%20test/04-صور-وخلفيات/) are available in PNG and SVG formats.
 
 ## How to Use
 

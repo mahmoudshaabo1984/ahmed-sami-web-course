@@ -7,6 +7,14 @@ desktop.ini
 # Local-only editor/agent settings
 .claude/
 
+# مكتبات محلية يعيد npm تثبيتها
+node_modules/
+
+# ملفات شخصية محلية خاصة بالمحاضرة 48
+/code/section5/web site 48 test/SKILL.MD
+/code/section5/web site 48 test/03-تقارير-وملاحظات/ملف_ذاكرة_*.md
+/code/section5/web site 48 test/03-تقارير-وملاحظات/Folder_Contents_Report.docx
+
 # Local backup of older code copies — do not publish
 اكواد قديمة/
 اكواد section 1 القديمة/
